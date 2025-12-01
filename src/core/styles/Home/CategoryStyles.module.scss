@@ -1,0 +1,16 @@
+@reference "tailwindcss";
+.category {
+    @apply p-3 relative aspect-video justify-center items-center flex border rounded-2xl overflow-hidden hover:scale-105 duration-300 cursor-pointer;
+    img {
+      @apply brightness-60;
+    }
+    > div {
+      @apply flex flex-col z-1 justify-center items-center gap-1 tracking-wider;
+      >div {
+        @apply p-4 aspect-square flex justify-center items-center rounded-full border;
+      }
+      p{
+        @apply text-white;
+      }
+    }
+}

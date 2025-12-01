@@ -1,0 +1,7 @@
+@reference "tailwindcss";
+.trustBar {
+    @apply flex w-1;
+    >div {
+        @apply md:flex-row md:gap-5 flex justify-around lg:p-2 flex-col text-wrap;
+    }
+}

@@ -1,0 +1,22 @@
+@reference "tailwindcss";
+.article {
+  @apply h-full text-center hover:scale-105 flex-1 transition duration-300 flex flex-col shadow-lg rounded-lg overflow-hidden box-border;
+  > div:first-child {
+    @apply aspect-square relative w-full transition duration-300;
+  }
+  > div:nth-child(2) {
+    @apply flex-1;
+    p:last-child {
+      @apply text-start ml-2;
+    }
+  }
+  > div:last-child {
+    @apply flex gap-2 m-3;
+    div{
+        @apply brightness-75;
+    }
+    span {
+      @apply text-xs;
+    }
+  }
+}

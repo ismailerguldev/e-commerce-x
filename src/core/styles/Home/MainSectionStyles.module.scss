@@ -1,0 +1,16 @@
+@reference "tailwindcss";
+.hero {
+  @apply flex flex-col lg:flex-row p-5 items-center justify-center ;
+  div:first-child {
+    @apply py-16;
+    h2 {
+      @apply text-7xl;
+    }
+    p {
+      @apply text-xl;
+    }
+  }
+  div:last-child {
+    @apply p-0 lg:w-2xl w-full aspect-square lg:aspect-video hidden lg:block;
+  }
+}

@@ -1,0 +1,18 @@
+@reference "tailwindcss";
+.header{
+    @apply py-4 flex justify-around items-center flex-col lg:flex-row shadow-xl;
+    span {
+        @apply text-2xl flex justify-center items-center gap-4;
+    }
+    nav {
+        ul {
+            @apply flex gap-4 justify-center items-center;
+            li {
+                @apply hover:-translate-y-2 duration-500 transition;
+            }
+        }
+    }
+}
+.footer {
+    @apply p-5 justify-center items-center flex text-white
+}

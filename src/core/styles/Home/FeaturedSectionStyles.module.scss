@@ -1,0 +1,16 @@
+@reference "tailwindcss";
+.section {
+  @apply p-4 text-center lg:text-start justify-self-center w-full;
+  h3 {
+    @apply text-4xl font-medium text-center;
+  }
+  >p {
+    @apply text-gray-500 text-center mt-3;
+  }
+  ul {
+    @apply flex flex-wrap flex-col lg:flex-row justify-center gap-8 items-stretch mt-4 w-full mx-auto;
+    li{
+      @apply w-full lg:max-w-1/6
+    }
+  }
+}
